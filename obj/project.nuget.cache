@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "8JvzBFbZNzf21yg0rZ064frhJSUuxrsYgeZxoUz9nMLK0C1vbynFqwcHKsC01iTix+hkGKvG5aKxqdIWH1Ka+w==",
+  "success": true,
+  "projectFilePath": "/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/Method Class Assignment Submission.csproj",
+  "expectedPackageFiles": [
+    "/Users/user/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/user/.nuget/packages/microsoft.netcore.app.host.osx-x64/6.0.31/microsoft.netcore.app.host.osx-x64.6.0.31.nupkg.sha512",
+    "/Users/user/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}

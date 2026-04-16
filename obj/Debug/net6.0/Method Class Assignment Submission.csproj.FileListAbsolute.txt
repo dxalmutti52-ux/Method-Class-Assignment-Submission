@@ -1,0 +1,15 @@
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/bin/Debug/net6.0/Method Class Assignment Submission
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/bin/Debug/net6.0/Method Class Assignment Submission.deps.json
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/bin/Debug/net6.0/Method Class Assignment Submission.runtimeconfig.json
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/bin/Debug/net6.0/Method Class Assignment Submission.dll
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/bin/Debug/net6.0/Method Class Assignment Submission.pdb
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/Method Class Assignment Submission.csproj.AssemblyReference.cache
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/Method Class Assignment Submission.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/Method Class Assignment Submission.AssemblyInfoInputs.cache
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/Method Class Assignment Submission.AssemblyInfo.cs
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/Method Class Assignment Submission.csproj.CoreCompileInputs.cache
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/Method Class Assignment Submission.dll
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/refint/Method Class Assignment Submission.dll
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/Method Class Assignment Submission.pdb
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/Method Class Assignment Submission.genruntimeconfig.cache
+/Users/user/Projects/Method Class Assignment Submission/Method Class Assignment Submission/obj/Debug/net6.0/ref/Method Class Assignment Submission.dll
